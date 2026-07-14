@@ -1,0 +1,650 @@
+[
+  {
+    "book_id": 2701,
+    "author_id": 1
+  },
+  {
+    "book_id": 1342,
+    "author_id": 2
+  },
+  {
+    "book_id": 1513,
+    "author_id": 3
+  },
+  {
+    "book_id": 45304,
+    "author_id": 4
+  },
+  {
+    "book_id": 2641,
+    "author_id": 5
+  },
+  {
+    "book_id": 2554,
+    "author_id": 6
+  },
+  {
+    "book_id": 11,
+    "author_id": 7
+  },
+  {
+    "book_id": 1184,
+    "author_id": 8
+  },
+  {
+    "book_id": 1184,
+    "author_id": 9
+  },
+  {
+    "book_id": 145,
+    "author_id": 10
+  },
+  {
+    "book_id": 84,
+    "author_id": 11
+  },
+  {
+    "book_id": 67979,
+    "author_id": 12
+  },
+  {
+    "book_id": 100,
+    "author_id": 3
+  },
+  {
+    "book_id": 1661,
+    "author_id": 13
+  },
+  {
+    "book_id": 5197,
+    "author_id": 14
+  },
+  {
+    "book_id": 1260,
+    "author_id": 15
+  },
+  {
+    "book_id": 2868,
+    "author_id": 16
+  },
+  {
+    "book_id": 3268,
+    "author_id": 17
+  },
+  {
+    "book_id": 345,
+    "author_id": 18
+  },
+  {
+    "book_id": 24739,
+    "author_id": 19
+  },
+  {
+    "book_id": 37106,
+    "author_id": 20
+  },
+  {
+    "book_id": 2680,
+    "author_id": 21
+  },
+  {
+    "book_id": 2465,
+    "author_id": 22
+  },
+  {
+    "book_id": 43,
+    "author_id": 23
+  },
+  {
+    "book_id": 1112,
+    "author_id": 3
+  },
+  {
+    "book_id": 1259,
+    "author_id": 8
+  },
+  {
+    "book_id": 1259,
+    "author_id": 9
+  },
+  {
+    "book_id": 8492,
+    "author_id": 24
+  },
+  {
+    "book_id": 65238,
+    "author_id": 25
+  },
+  {
+    "book_id": 21839,
+    "author_id": 2
+  },
+  {
+    "book_id": 6133,
+    "author_id": 26
+  },
+  {
+    "book_id": 3011,
+    "author_id": 27
+  },
+  {
+    "book_id": 3296,
+    "author_id": 4
+  },
+  {
+    "book_id": 22541,
+    "author_id": 28
+  },
+  {
+    "book_id": 19476,
+    "author_id": 29
+  },
+  {
+    "book_id": 1695,
+    "author_id": 30
+  },
+  {
+    "book_id": 7326,
+    "author_id": 31
+  },
+  {
+    "book_id": 28054,
+    "author_id": 6
+  },
+  {
+    "book_id": 23784,
+    "author_id": 32
+  },
+  {
+    "book_id": 16389,
+    "author_id": 33
+  },
+  {
+    "book_id": 27509,
+    "author_id": 34
+  },
+  {
+    "book_id": 831,
+    "author_id": 35
+  },
+  {
+    "book_id": 27475,
+    "author_id": 36
+  },
+  {
+    "book_id": 601,
+    "author_id": 37
+  },
+  {
+    "book_id": 74,
+    "author_id": 38
+  },
+  {
+    "book_id": 72,
+    "author_id": 39
+  },
+  {
+    "book_id": 64317,
+    "author_id": 40
+  },
+  {
+    "book_id": 394,
+    "author_id": 41
+  },
+  {
+    "book_id": 6761,
+    "author_id": 42
+  },
+  {
+    "book_id": 2160,
+    "author_id": 42
+  },
+  {
+    "book_id": 59828,
+    "author_id": 43
+  },
+  {
+    "book_id": 59828,
+    "author_id": 44
+  },
+  {
+    "book_id": 20203,
+    "author_id": 45
+  },
+  {
+    "book_id": 468,
+    "author_id": 46
+  },
+  {
+    "book_id": 6593,
+    "author_id": 47
+  },
+  {
+    "book_id": 4085,
+    "author_id": 42
+  },
+  {
+    "book_id": 24793,
+    "author_id": 48
+  },
+  {
+    "book_id": 75201,
+    "author_id": 49
+  },
+  {
+    "book_id": 71046,
+    "author_id": 50
+  },
+  {
+    "book_id": 245,
+    "author_id": 38
+  },
+  {
+    "book_id": 19771,
+    "author_id": 51
+  },
+  {
+    "book_id": 564,
+    "author_id": 52
+  },
+  {
+    "book_id": 244,
+    "author_id": 13
+  },
+  {
+    "book_id": 161,
+    "author_id": 2
+  },
+  {
+    "book_id": 42,
+    "author_id": 23
+  },
+  {
+    "book_id": 2852,
+    "author_id": 13
+  },
+  {
+    "book_id": 25789,
+    "author_id": 53
+  },
+  {
+    "book_id": 76639,
+    "author_id": 54
+  },
+  {
+    "book_id": 34413,
+    "author_id": 55
+  },
+  {
+    "book_id": 768,
+    "author_id": 56
+  },
+  {
+    "book_id": 2148,
+    "author_id": 57
+  },
+  {
+    "book_id": 26563,
+    "author_id": 58
+  },
+  {
+    "book_id": 23,
+    "author_id": 59
+  },
+  {
+    "book_id": 26471,
+    "author_id": 60
+  },
+  {
+    "book_id": 22163,
+    "author_id": 61
+  },
+  {
+    "book_id": 2527,
+    "author_id": 62
+  },
+  {
+    "book_id": 1727,
+    "author_id": 63
+  },
+  {
+    "book_id": 6400,
+    "author_id": 64
+  },
+  {
+    "book_id": 76,
+    "author_id": 38
+  },
+  {
+    "book_id": 22187,
+    "author_id": 65
+  },
+  {
+    "book_id": 7889,
+    "author_id": 62
+  },
+  {
+    "book_id": 103,
+    "author_id": 66
+  },
+  {
+    "book_id": 18857,
+    "author_id": 66
+  },
+  {
+    "book_id": 393,
+    "author_id": 67
+  },
+  {
+    "book_id": 76178,
+    "author_id": 68
+  },
+  {
+    "book_id": 209,
+    "author_id": 69
+  },
+  {
+    "book_id": 589,
+    "author_id": 23
+  },
+  {
+    "book_id": 17460,
+    "author_id": 70
+  },
+  {
+    "book_id": 23184,
+    "author_id": 71
+  },
+  {
+    "book_id": 18459,
+    "author_id": 72
+  },
+  {
+    "book_id": 55,
+    "author_id": 73
+  },
+  {
+    "book_id": 7452,
+    "author_id": 74
+  },
+  {
+    "book_id": 14244,
+    "author_id": 75
+  },
+  {
+    "book_id": 2002,
+    "author_id": 76
+  },
+  {
+    "book_id": 8197,
+    "author_id": 77
+  },
+  {
+    "book_id": 120,
+    "author_id": 23
+  },
+  {
+    "book_id": 2620,
+    "author_id": 78
+  },
+  {
+    "book_id": 2097,
+    "author_id": 13
+  },
+  {
+    "book_id": 26315,
+    "author_id": 79
+  },
+  {
+    "book_id": 1514,
+    "author_id": 3
+  },
+  {
+    "book_id": 1523,
+    "author_id": 3
+  },
+  {
+    "book_id": 3922,
+    "author_id": 80
+  },
+  {
+    "book_id": 70854,
+    "author_id": 81
+  },
+  {
+    "book_id": 4712,
+    "author_id": 48
+  },
+  {
+    "book_id": 18875,
+    "author_id": 82
+  },
+  {
+    "book_id": 2147,
+    "author_id": 57
+  },
+  {
+    "book_id": 4499,
+    "author_id": 83
+  },
+  {
+    "book_id": 15399,
+    "author_id": 84
+  },
+  {
+    "book_id": 10441,
+    "author_id": 24
+  },
+  {
+    "book_id": 1608,
+    "author_id": 85
+  },
+  {
+    "book_id": 2825,
+    "author_id": 86
+  },
+  {
+    "book_id": 7524,
+    "author_id": 87
+  },
+  {
+    "book_id": 11030,
+    "author_id": 88
+  },
+  {
+    "book_id": 4200,
+    "author_id": 89
+  },
+  {
+    "book_id": 6635,
+    "author_id": 90
+  },
+  {
+    "book_id": 921,
+    "author_id": 91
+  },
+  {
+    "book_id": 45839,
+    "author_id": 18
+  },
+  {
+    "book_id": 42671,
+    "author_id": 2
+  },
+  {
+    "book_id": 2591,
+    "author_id": 92
+  },
+  {
+    "book_id": 2591,
+    "author_id": 93
+  },
+  {
+    "book_id": 10148,
+    "author_id": 94
+  },
+  {
+    "book_id": 69087,
+    "author_id": 25
+  },
+  {
+    "book_id": 1212,
+    "author_id": 2
+  },
+  {
+    "book_id": 583,
+    "author_id": 95
+  },
+  {
+    "book_id": 863,
+    "author_id": 25
+  },
+  {
+    "book_id": 224,
+    "author_id": 96
+  },
+  {
+    "book_id": 20628,
+    "author_id": 97
+  },
+  {
+    "book_id": 20546,
+    "author_id": 98
+  },
+  {
+    "book_id": 6081,
+    "author_id": 99
+  },
+  {
+    "book_id": 17157,
+    "author_id": 100
+  },
+  {
+    "book_id": 834,
+    "author_id": 13
+  },
+  {
+    "book_id": 108,
+    "author_id": 13
+  },
+  {
+    "book_id": 98,
+    "author_id": 52
+  },
+  {
+    "book_id": 23172,
+    "author_id": 101
+  },
+  {
+    "book_id": 175,
+    "author_id": 102
+  },
+  {
+    "book_id": 16,
+    "author_id": 103
+  },
+  {
+    "book_id": 23500,
+    "author_id": 104
+  },
+  {
+    "book_id": 23500,
+    "author_id": 105
+  },
+  {
+    "book_id": 20121,
+    "author_id": 106
+  },
+  {
+    "book_id": 20121,
+    "author_id": 107
+  },
+  {
+    "book_id": 2162,
+    "author_id": 108
+  },
+  {
+    "book_id": 8954,
+    "author_id": 109
+  },
+  {
+    "book_id": 2600,
+    "author_id": 110
+  },
+  {
+    "book_id": 27558,
+    "author_id": 34
+  },
+  {
+    "book_id": 23599,
+    "author_id": 111
+  },
+  {
+    "book_id": 10002,
+    "author_id": 112
+  },
+  {
+    "book_id": 174,
+    "author_id": 91
+  },
+  {
+    "book_id": 11982,
+    "author_id": 113
+  },
+  {
+    "book_id": 24149,
+    "author_id": 114
+  },
+  {
+    "book_id": 3289,
+    "author_id": 13
+  },
+  {
+    "book_id": 47530,
+    "author_id": 52
+  },
+  {
+    "book_id": 204,
+    "author_id": 30
+  },
+  {
+    "book_id": 155,
+    "author_id": 95
+  },
+  {
+    "book_id": 2087,
+    "author_id": 115
+  },
+  {
+    "book_id": 7735,
+    "author_id": 116
+  },
+  {
+    "book_id": 8486,
+    "author_id": 117
+  },
+  {
+    "book_id": 2350,
+    "author_id": 13
+  },
+  {
+    "book_id": 2760,
+    "author_id": 8
+  },
+  {
+    "book_id": 1155,
+    "author_id": 25
+  },
+  {
+    "book_id": 2739,
+    "author_id": 115
+  },
+  {
+    "book_id": 12345,
+    "author_id": 118
+  },
+  {
+    "book_id": 1063,
+    "author_id": 57
+  }
+]

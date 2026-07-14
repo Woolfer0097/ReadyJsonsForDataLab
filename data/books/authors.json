@@ -1,0 +1,710 @@
+[
+  {
+    "id": 1,
+    "name": "Melville, Herman",
+    "birth_year": 1819,
+    "death_year": 1891
+  },
+  {
+    "id": 2,
+    "name": "Austen, Jane",
+    "birth_year": 1775,
+    "death_year": 1817
+  },
+  {
+    "id": 3,
+    "name": "Shakespeare, William",
+    "birth_year": 1564,
+    "death_year": 1616
+  },
+  {
+    "id": 4,
+    "name": "Augustine, of Hippo, Saint",
+    "birth_year": 354,
+    "death_year": 430
+  },
+  {
+    "id": 5,
+    "name": "Forster, E. M. (Edward Morgan)",
+    "birth_year": 1879,
+    "death_year": 1970
+  },
+  {
+    "id": 6,
+    "name": "Dostoyevsky, Fyodor",
+    "birth_year": 1821,
+    "death_year": 1881
+  },
+  {
+    "id": 7,
+    "name": "Carroll, Lewis",
+    "birth_year": 1832,
+    "death_year": 1898
+  },
+  {
+    "id": 8,
+    "name": "Dumas, Alexandre",
+    "birth_year": 1802,
+    "death_year": 1870
+  },
+  {
+    "id": 9,
+    "name": "Maquet, Auguste",
+    "birth_year": 1813,
+    "death_year": 1888
+  },
+  {
+    "id": 10,
+    "name": "Eliot, George",
+    "birth_year": 1819,
+    "death_year": 1880
+  },
+  {
+    "id": 11,
+    "name": "Shelley, Mary Wollstonecraft",
+    "birth_year": 1797,
+    "death_year": 1851
+  },
+  {
+    "id": 12,
+    "name": "Montgomery, L. M. (Lucy Maud)",
+    "birth_year": 1874,
+    "death_year": 1942
+  },
+  {
+    "id": 13,
+    "name": "Doyle, Arthur Conan",
+    "birth_year": 1859,
+    "death_year": 1930
+  },
+  {
+    "id": 14,
+    "name": "Wagner, Richard",
+    "birth_year": 1813,
+    "death_year": 1883
+  },
+  {
+    "id": 15,
+    "name": "Brontë, Charlotte",
+    "birth_year": 1816,
+    "death_year": 1855
+  },
+  {
+    "id": 16,
+    "name": "Hume, Fergus",
+    "birth_year": 1859,
+    "death_year": 1932
+  },
+  {
+    "id": 17,
+    "name": "Radcliffe, Ann Ward",
+    "birth_year": 1764,
+    "death_year": 1823
+  },
+  {
+    "id": 18,
+    "name": "Stoker, Bram",
+    "birth_year": 1847,
+    "death_year": 1912
+  },
+  {
+    "id": 19,
+    "name": "Bidwell, Austin",
+    "birth_year": null,
+    "death_year": null
+  },
+  {
+    "id": 20,
+    "name": "Alcott, Louisa May",
+    "birth_year": 1832,
+    "death_year": 1888
+  },
+  {
+    "id": 21,
+    "name": "Marcus Aurelius, Emperor of Rome",
+    "birth_year": 121,
+    "death_year": 180
+  },
+  {
+    "id": 22,
+    "name": "Mérimée, Prosper",
+    "birth_year": 1803,
+    "death_year": 1870
+  },
+  {
+    "id": 23,
+    "name": "Stevenson, Robert Louis",
+    "birth_year": 1850,
+    "death_year": 1894
+  },
+  {
+    "id": 24,
+    "name": "Chambers, Robert W. (Robert William)",
+    "birth_year": 1865,
+    "death_year": 1933
+  },
+  {
+    "id": 25,
+    "name": "Christie, Agatha",
+    "birth_year": 1890,
+    "death_year": 1976
+  },
+  {
+    "id": 26,
+    "name": "Leblanc, Maurice",
+    "birth_year": 1864,
+    "death_year": 1941
+  },
+  {
+    "id": 27,
+    "name": "Scott, Walter",
+    "birth_year": 1771,
+    "death_year": 1832
+  },
+  {
+    "id": 28,
+    "name": "Harrison, Harry",
+    "birth_year": 1925,
+    "death_year": 2012
+  },
+  {
+    "id": 29,
+    "name": "Griffith, George Chetwynd",
+    "birth_year": 1857,
+    "death_year": 1906
+  },
+  {
+    "id": 30,
+    "name": "Chesterton, G. K. (Gilbert Keith)",
+    "birth_year": 1874,
+    "death_year": 1936
+  },
+  {
+    "id": 31,
+    "name": "Gough, George W.",
+    "birth_year": null,
+    "death_year": null
+  },
+  {
+    "id": 32,
+    "name": "Malet, Lucas",
+    "birth_year": 1852,
+    "death_year": 1931
+  },
+  {
+    "id": 33,
+    "name": "Von Arnim, Elizabeth",
+    "birth_year": 1866,
+    "death_year": 1941
+  },
+  {
+    "id": 34,
+    "name": "United States. Central Intelligence Agency",
+    "birth_year": null,
+    "death_year": null
+  },
+  {
+    "id": 35,
+    "name": "Chrétien, de Troyes, active 12th century",
+    "birth_year": null,
+    "death_year": null
+  },
+  {
+    "id": 36,
+    "name": "Ryan, Marah Ellis",
+    "birth_year": 1866,
+    "death_year": 1934
+  },
+  {
+    "id": 37,
+    "name": "Lewis, M. G. (Matthew Gregory)",
+    "birth_year": 1775,
+    "death_year": 1818
+  },
+  {
+    "id": 38,
+    "name": "Twain, Mark",
+    "birth_year": 1835,
+    "death_year": 1910
+  },
+  {
+    "id": 39,
+    "name": "Burroughs, Edgar Rice",
+    "birth_year": 1875,
+    "death_year": 1950
+  },
+  {
+    "id": 40,
+    "name": "Fitzgerald, F. Scott (Francis Scott)",
+    "birth_year": 1896,
+    "death_year": 1940
+  },
+  {
+    "id": 41,
+    "name": "Gaskell, Elizabeth Cleghorn",
+    "birth_year": 1810,
+    "death_year": 1865
+  },
+  {
+    "id": 42,
+    "name": "Smollett, T. (Tobias)",
+    "birth_year": 1721,
+    "death_year": 1771
+  },
+  {
+    "id": 43,
+    "name": "Prest, Thomas Peckett",
+    "birth_year": 1810,
+    "death_year": 1859
+  },
+  {
+    "id": 44,
+    "name": "Rymer, James Malcolm",
+    "birth_year": null,
+    "death_year": 1884
+  },
+  {
+    "id": 45,
+    "name": "Franklin, Benjamin",
+    "birth_year": 1706,
+    "death_year": 1790
+  },
+  {
+    "id": 46,
+    "name": "Prévost, abbé",
+    "birth_year": 1697,
+    "death_year": 1763
+  },
+  {
+    "id": 47,
+    "name": "Fielding, Henry",
+    "birth_year": 1707,
+    "death_year": 1754
+  },
+  {
+    "id": 48,
+    "name": "Day, Holman",
+    "birth_year": 1865,
+    "death_year": 1935
+  },
+  {
+    "id": 49,
+    "name": "Hemingway, Ernest",
+    "birth_year": 1899,
+    "death_year": 1961
+  },
+  {
+    "id": 50,
+    "name": "Boase, Frederic",
+    "birth_year": 1843,
+    "death_year": 1916
+  },
+  {
+    "id": 51,
+    "name": "Disraeli, Benjamin, Earl of Beaconsfield",
+    "birth_year": 1804,
+    "death_year": 1881
+  },
+  {
+    "id": 52,
+    "name": "Dickens, Charles",
+    "birth_year": 1812,
+    "death_year": 1870
+  },
+  {
+    "id": 53,
+    "name": "Robinson, A. Mary F. (Agnes Mary Frances)",
+    "birth_year": 1857,
+    "death_year": 1944
+  },
+  {
+    "id": 54,
+    "name": "Rousseau, Jean-Jacques",
+    "birth_year": 1712,
+    "death_year": 1778
+  },
+  {
+    "id": 55,
+    "name": "Wollstonecraft, Mary",
+    "birth_year": 1759,
+    "death_year": 1797
+  },
+  {
+    "id": 56,
+    "name": "Brontë, Emily",
+    "birth_year": 1818,
+    "death_year": 1848
+  },
+  {
+    "id": 57,
+    "name": "Poe, Edgar Allan",
+    "birth_year": 1809,
+    "death_year": 1849
+  },
+  {
+    "id": 58,
+    "name": "Cromie, Robert",
+    "birth_year": 1856,
+    "death_year": 1907
+  },
+  {
+    "id": 59,
+    "name": "Douglass, Frederick",
+    "birth_year": 1818,
+    "death_year": 1895
+  },
+  {
+    "id": 60,
+    "name": "Masters, Edgar Lee",
+    "birth_year": 1868,
+    "death_year": 1950
+  },
+  {
+    "id": 61,
+    "name": "Stratemeyer, Edward",
+    "birth_year": 1862,
+    "death_year": 1930
+  },
+  {
+    "id": 62,
+    "name": "Goethe, Johann Wolfgang von",
+    "birth_year": 1749,
+    "death_year": 1832
+  },
+  {
+    "id": 63,
+    "name": "Homer",
+    "birth_year": -750,
+    "death_year": -650
+  },
+  {
+    "id": 64,
+    "name": "Suetonius",
+    "birth_year": null,
+    "death_year": null
+  },
+  {
+    "id": 65,
+    "name": "Various",
+    "birth_year": null,
+    "death_year": null
+  },
+  {
+    "id": 66,
+    "name": "Verne, Jules",
+    "birth_year": 1828,
+    "death_year": 1905
+  },
+  {
+    "id": 67,
+    "name": "Stacpoole, H. De Vere (Henry De Vere)",
+    "birth_year": 1863,
+    "death_year": 1951
+  },
+  {
+    "id": 68,
+    "name": "Bannon, Ann",
+    "birth_year": 1932,
+    "death_year": null
+  },
+  {
+    "id": 69,
+    "name": "James, Henry",
+    "birth_year": 1843,
+    "death_year": 1916
+  },
+  {
+    "id": 70,
+    "name": "Blackmore, R. D. (Richard Doddridge)",
+    "birth_year": 1825,
+    "death_year": 1900
+  },
+  {
+    "id": 71,
+    "name": "Flagg, Edmund",
+    "birth_year": 1815,
+    "death_year": 1890
+  },
+  {
+    "id": 72,
+    "name": "Colonna, Francesco",
+    "birth_year": null,
+    "death_year": 1527
+  },
+  {
+    "id": 73,
+    "name": "Baum, L. Frank (Lyman Frank)",
+    "birth_year": 1856,
+    "death_year": 1919
+  },
+  {
+    "id": 74,
+    "name": "Yogananda, Paramahansa",
+    "birth_year": 1893,
+    "death_year": 1952
+  },
+  {
+    "id": 75,
+    "name": "Bédier, Joseph",
+    "birth_year": 1864,
+    "death_year": 1938
+  },
+  {
+    "id": 76,
+    "name": "Browning, Elizabeth Barrett",
+    "birth_year": 1806,
+    "death_year": 1861
+  },
+  {
+    "id": 77,
+    "name": "Hope, Laurence",
+    "birth_year": 1865,
+    "death_year": 1904
+  },
+  {
+    "id": 78,
+    "name": "Stevenson, Burton Egbert",
+    "birth_year": 1872,
+    "death_year": 1962
+  },
+  {
+    "id": 79,
+    "name": "Stopes, C. C. (Charlotte Carmichael)",
+    "birth_year": 1840,
+    "death_year": 1929
+  },
+  {
+    "id": 80,
+    "name": "France, Anatole",
+    "birth_year": 1844,
+    "death_year": 1924
+  },
+  {
+    "id": 81,
+    "name": "Sidney, Philip",
+    "birth_year": 1554,
+    "death_year": 1586
+  },
+  {
+    "id": 82,
+    "name": "Stringer, Arthur",
+    "birth_year": 1874,
+    "death_year": 1950
+  },
+  {
+    "id": 83,
+    "name": "Meredith, George",
+    "birth_year": 1828,
+    "death_year": 1909
+  },
+  {
+    "id": 84,
+    "name": "Equiano, Olaudah",
+    "birth_year": 1745,
+    "death_year": 1797
+  },
+  {
+    "id": 85,
+    "name": "Dumas, Alexandre",
+    "birth_year": 1824,
+    "death_year": 1895
+  },
+  {
+    "id": 86,
+    "name": "La Motte-Fouqué, Friedrich Heinrich Karl, Freiherr de",
+    "birth_year": 1777,
+    "death_year": 1843
+  },
+  {
+    "id": 87,
+    "name": "Tacitus, Cornelius",
+    "birth_year": 56,
+    "death_year": 117
+  },
+  {
+    "id": 88,
+    "name": "Jacobs, Harriet A. (Harriet Ann)",
+    "birth_year": 1813,
+    "death_year": 1897
+  },
+  {
+    "id": 89,
+    "name": "Pepys, Samuel",
+    "birth_year": 1633,
+    "death_year": 1703
+  },
+  {
+    "id": 90,
+    "name": "Rice, Alice Caldwell Hegan",
+    "birth_year": 1870,
+    "death_year": 1942
+  },
+  {
+    "id": 91,
+    "name": "Wilde, Oscar",
+    "birth_year": 1854,
+    "death_year": 1900
+  },
+  {
+    "id": 92,
+    "name": "Grimm, Jacob",
+    "birth_year": 1785,
+    "death_year": 1863
+  },
+  {
+    "id": 93,
+    "name": "Grimm, Wilhelm",
+    "birth_year": 1786,
+    "death_year": 1859
+  },
+  {
+    "id": 94,
+    "name": "Pyle, Howard",
+    "birth_year": 1853,
+    "death_year": 1911
+  },
+  {
+    "id": 95,
+    "name": "Collins, Wilkie",
+    "birth_year": 1824,
+    "death_year": 1889
+  },
+  {
+    "id": 96,
+    "name": "Hardy, Thomas",
+    "birth_year": 1840,
+    "death_year": 1928
+  },
+  {
+    "id": 97,
+    "name": "Ford, Sewell",
+    "birth_year": 1868,
+    "death_year": 1946
+  },
+  {
+    "id": 98,
+    "name": "Rees, Arthur J. (Arthur John)",
+    "birth_year": 1872,
+    "death_year": 1942
+  },
+  {
+    "id": 99,
+    "name": "Coleridge, Samuel Taylor",
+    "birth_year": 1772,
+    "death_year": 1834
+  },
+  {
+    "id": 100,
+    "name": "Swift, Jonathan",
+    "birth_year": 1667,
+    "death_year": 1745
+  },
+  {
+    "id": 101,
+    "name": "Bierce, Ambrose",
+    "birth_year": 1842,
+    "death_year": 1913
+  },
+  {
+    "id": 102,
+    "name": "Leroux, Gaston",
+    "birth_year": 1868,
+    "death_year": 1927
+  },
+  {
+    "id": 103,
+    "name": "Barrie, J. M. (James Matthew)",
+    "birth_year": 1860,
+    "death_year": 1937
+  },
+  {
+    "id": 104,
+    "name": "Williamson, C. N. (Charles Norris)",
+    "birth_year": 1859,
+    "death_year": 1920
+  },
+  {
+    "id": 105,
+    "name": "Williamson, A. M. (Alice Muriel)",
+    "birth_year": 1869,
+    "death_year": 1933
+  },
+  {
+    "id": 106,
+    "name": "Piper, H. Beam",
+    "birth_year": 1904,
+    "death_year": 1964
+  },
+  {
+    "id": 107,
+    "name": "McGuire, John J. (John Joseph)",
+    "birth_year": 1917,
+    "death_year": 1981
+  },
+  {
+    "id": 108,
+    "name": "Goldman, Emma",
+    "birth_year": 1869,
+    "death_year": 1940
+  },
+  {
+    "id": 109,
+    "name": "Braddon, M. E. (Mary Elizabeth)",
+    "birth_year": 1835,
+    "death_year": 1915
+  },
+  {
+    "id": 110,
+    "name": "Tolstoy, Leo, graf",
+    "birth_year": 1828,
+    "death_year": 1910
+  },
+  {
+    "id": 111,
+    "name": "Smith, George O. (George Oliver)",
+    "birth_year": 1911,
+    "death_year": 1981
+  },
+  {
+    "id": 112,
+    "name": "Hodgson, William Hope",
+    "birth_year": 1877,
+    "death_year": 1918
+  },
+  {
+    "id": 113,
+    "name": "Stanton, Elizabeth Cady",
+    "birth_year": 1815,
+    "death_year": 1902
+  },
+  {
+    "id": 114,
+    "name": "Leinster, Murray",
+    "birth_year": 1896,
+    "death_year": 1975
+  },
+  {
+    "id": 115,
+    "name": "Darwin, Charles",
+    "birth_year": 1809,
+    "death_year": 1882
+  },
+  {
+    "id": 116,
+    "name": "Lytton, Edward Bulwer Lytton, Baron",
+    "birth_year": 1803,
+    "death_year": 1873
+  },
+  {
+    "id": 117,
+    "name": "James, M. R. (Montague Rhodes)",
+    "birth_year": 1862,
+    "death_year": 1936
+  },
+  {
+    "id": 118,
+    "name": "Lawson, Thomas William",
+    "birth_year": 1857,
+    "death_year": 1925
+  }
+]

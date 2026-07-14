@@ -1,0 +1,1666 @@
+[
+  {
+    "id": 1,
+    "user_id": 1,
+    "total": 13037.88,
+    "discounted_total": 11510.81,
+    "total_products": 4,
+    "total_quantity": 12
+  },
+  {
+    "id": 2,
+    "user_id": 2,
+    "total": 139.93,
+    "discounted_total": 125.7,
+    "total_products": 2,
+    "total_quantity": 7
+  },
+  {
+    "id": 3,
+    "user_id": 3,
+    "total": 1794.85,
+    "discounted_total": 1625.77,
+    "total_products": 6,
+    "total_quantity": 15
+  },
+  {
+    "id": 4,
+    "user_id": 4,
+    "total": 689.93,
+    "discounted_total": 636.81,
+    "total_products": 2,
+    "total_quantity": 7
+  },
+  {
+    "id": 5,
+    "user_id": 5,
+    "total": 1467.88,
+    "discounted_total": 1205.8,
+    "total_products": 3,
+    "total_quantity": 12
+  },
+  {
+    "id": 6,
+    "user_id": 6,
+    "total": 55453.86,
+    "discounted_total": 46641.06,
+    "total_products": 4,
+    "total_quantity": 14
+  },
+  {
+    "id": 7,
+    "user_id": 7,
+    "total": 1229.86,
+    "discounted_total": 1103.65,
+    "total_products": 6,
+    "total_quantity": 14
+  },
+  {
+    "id": 8,
+    "user_id": 8,
+    "total": 6337.83,
+    "discounted_total": 5771.32,
+    "total_products": 6,
+    "total_quantity": 17
+  },
+  {
+    "id": 9,
+    "user_id": 9,
+    "total": 29709.9,
+    "discounted_total": 27993.46,
+    "total_products": 4,
+    "total_quantity": 10
+  },
+  {
+    "id": 10,
+    "user_id": 10,
+    "total": 152.44,
+    "discounted_total": 131.34,
+    "total_products": 2,
+    "total_quantity": 6
+  },
+  {
+    "id": 11,
+    "user_id": 11,
+    "total": 61831.75,
+    "discounted_total": 57397.84,
+    "total_products": 5,
+    "total_quantity": 15
+  },
+  {
+    "id": 12,
+    "user_id": 12,
+    "total": 37767.32,
+    "discounted_total": 35410.79,
+    "total_products": 6,
+    "total_quantity": 18
+  },
+  {
+    "id": 13,
+    "user_id": 13,
+    "total": 16.54,
+    "discounted_total": 14.97,
+    "total_products": 2,
+    "total_quantity": 6
+  },
+  {
+    "id": 14,
+    "user_id": 14,
+    "total": 209.9,
+    "discounted_total": 184.59,
+    "total_products": 3,
+    "total_quantity": 10
+  },
+  {
+    "id": 15,
+    "user_id": 15,
+    "total": 249.95,
+    "discounted_total": 214.68,
+    "total_products": 3,
+    "total_quantity": 5
+  },
+  {
+    "id": 16,
+    "user_id": 16,
+    "total": 384.92,
+    "discounted_total": 364.7,
+    "total_products": 2,
+    "total_quantity": 8
+  },
+  {
+    "id": 17,
+    "user_id": 17,
+    "total": 5531.34,
+    "discounted_total": 5014.94,
+    "total_products": 4,
+    "total_quantity": 16
+  },
+  {
+    "id": 18,
+    "user_id": 18,
+    "total": 128999.9,
+    "discounted_total": 124978.81,
+    "total_products": 2,
+    "total_quantity": 10
+  },
+  {
+    "id": 19,
+    "user_id": 19,
+    "total": 22142.88,
+    "discounted_total": 21308.13,
+    "total_products": 5,
+    "total_quantity": 12
+  },
+  {
+    "id": 20,
+    "user_id": 20,
+    "total": 4711.88,
+    "discounted_total": 4251.41,
+    "total_products": 4,
+    "total_quantity": 12
+  },
+  {
+    "id": 21,
+    "user_id": 21,
+    "total": 12939.94,
+    "discounted_total": 10966.03,
+    "total_products": 3,
+    "total_quantity": 6
+  },
+  {
+    "id": 22,
+    "user_id": 22,
+    "total": 307.92,
+    "discounted_total": 296.47,
+    "total_products": 3,
+    "total_quantity": 8
+  },
+  {
+    "id": 23,
+    "user_id": 23,
+    "total": 2499.91,
+    "discounted_total": 2123.87,
+    "total_products": 2,
+    "total_quantity": 9
+  },
+  {
+    "id": 24,
+    "user_id": 24,
+    "total": 30299.94,
+    "discounted_total": 26780.04,
+    "total_products": 2,
+    "total_quantity": 6
+  },
+  {
+    "id": 25,
+    "user_id": 25,
+    "total": 1228.35,
+    "discounted_total": 1070.83,
+    "total_products": 5,
+    "total_quantity": 15
+  },
+  {
+    "id": 26,
+    "user_id": 26,
+    "total": 1111.84,
+    "discounted_total": 1021.64,
+    "total_products": 4,
+    "total_quantity": 16
+  },
+  {
+    "id": 27,
+    "user_id": 27,
+    "total": 111014.85,
+    "discounted_total": 100496.36,
+    "total_products": 4,
+    "total_quantity": 15
+  },
+  {
+    "id": 28,
+    "user_id": 28,
+    "total": 5944.77,
+    "discounted_total": 5531.37,
+    "total_products": 6,
+    "total_quantity": 23
+  },
+  {
+    "id": 29,
+    "user_id": 29,
+    "total": 2359.84,
+    "discounted_total": 2077.88,
+    "total_products": 4,
+    "total_quantity": 16
+  },
+  {
+    "id": 30,
+    "user_id": 30,
+    "total": 186110.85,
+    "discounted_total": 155507.16,
+    "total_products": 6,
+    "total_quantity": 15
+  },
+  {
+    "id": 31,
+    "user_id": 31,
+    "total": 1268.88,
+    "discounted_total": 1111,
+    "total_products": 5,
+    "total_quantity": 12
+  },
+  {
+    "id": 32,
+    "user_id": 32,
+    "total": 187.44,
+    "discounted_total": 153.2,
+    "total_products": 2,
+    "total_quantity": 6
+  },
+  {
+    "id": 33,
+    "user_id": 33,
+    "total": 129057.77,
+    "discounted_total": 125461.58,
+    "total_products": 6,
+    "total_quantity": 23
+  },
+  {
+    "id": 34,
+    "user_id": 34,
+    "total": 1479.92,
+    "discounted_total": 1240.78,
+    "total_products": 3,
+    "total_quantity": 8
+  },
+  {
+    "id": 35,
+    "user_id": 35,
+    "total": 618.86,
+    "discounted_total": 507.21,
+    "total_products": 6,
+    "total_quantity": 14
+  },
+  {
+    "id": 36,
+    "user_id": 36,
+    "total": 98.91,
+    "discounted_total": 89.37,
+    "total_products": 3,
+    "total_quantity": 9
+  },
+  {
+    "id": 37,
+    "user_id": 37,
+    "total": 129.93,
+    "discounted_total": 119.32,
+    "total_products": 2,
+    "total_quantity": 7
+  },
+  {
+    "id": 38,
+    "user_id": 38,
+    "total": 409.95,
+    "discounted_total": 334.61,
+    "total_products": 3,
+    "total_quantity": 5
+  },
+  {
+    "id": 39,
+    "user_id": 39,
+    "total": 279.96,
+    "discounted_total": 249.24,
+    "total_products": 2,
+    "total_quantity": 4
+  },
+  {
+    "id": 40,
+    "user_id": 40,
+    "total": 263.9,
+    "discounted_total": 253.64,
+    "total_products": 3,
+    "total_quantity": 10
+  },
+  {
+    "id": 41,
+    "user_id": 41,
+    "total": 49649.82,
+    "discounted_total": 46340.09,
+    "total_products": 5,
+    "total_quantity": 18
+  },
+  {
+    "id": 42,
+    "user_id": 42,
+    "total": 626.84,
+    "discounted_total": 531.17,
+    "total_products": 5,
+    "total_quantity": 16
+  },
+  {
+    "id": 43,
+    "user_id": 43,
+    "total": 1689.88,
+    "discounted_total": 1521.19,
+    "total_products": 4,
+    "total_quantity": 12
+  },
+  {
+    "id": 44,
+    "user_id": 44,
+    "total": 47055.84,
+    "discounted_total": 43550.16,
+    "total_products": 6,
+    "total_quantity": 16
+  },
+  {
+    "id": 45,
+    "user_id": 45,
+    "total": 132262.29,
+    "discounted_total": 121385.95,
+    "total_products": 6,
+    "total_quantity": 21
+  },
+  {
+    "id": 46,
+    "user_id": 46,
+    "total": 67607.33,
+    "discounted_total": 56101.67,
+    "total_products": 4,
+    "total_quantity": 17
+  },
+  {
+    "id": 47,
+    "user_id": 47,
+    "total": 50539.87,
+    "discounted_total": 49199.91,
+    "total_products": 5,
+    "total_quantity": 13
+  },
+  {
+    "id": 48,
+    "user_id": 48,
+    "total": 110.91,
+    "discounted_total": 101.89,
+    "total_products": 2,
+    "total_quantity": 9
+  },
+  {
+    "id": 49,
+    "user_id": 49,
+    "total": 4208.81,
+    "discounted_total": 3843.75,
+    "total_products": 5,
+    "total_quantity": 19
+  },
+  {
+    "id": 50,
+    "user_id": 50,
+    "total": 13144.93,
+    "discounted_total": 10852.12,
+    "total_products": 3,
+    "total_quantity": 7
+  },
+  {
+    "id": 51,
+    "user_id": 51,
+    "total": 36519.9,
+    "discounted_total": 32961.03,
+    "total_products": 5,
+    "total_quantity": 10
+  },
+  {
+    "id": 52,
+    "user_id": 52,
+    "total": 134382.82,
+    "discounted_total": 130175.28,
+    "total_products": 6,
+    "total_quantity": 18
+  },
+  {
+    "id": 53,
+    "user_id": 53,
+    "total": 1079.94,
+    "discounted_total": 1028.19,
+    "total_products": 2,
+    "total_quantity": 6
+  },
+  {
+    "id": 54,
+    "user_id": 54,
+    "total": 10999.95,
+    "discounted_total": 9998.55,
+    "total_products": 2,
+    "total_quantity": 5
+  },
+  {
+    "id": 55,
+    "user_id": 55,
+    "total": 42.96,
+    "discounted_total": 39.92,
+    "total_products": 2,
+    "total_quantity": 4
+  },
+  {
+    "id": 56,
+    "user_id": 56,
+    "total": 121.97,
+    "discounted_total": 109.12,
+    "total_products": 2,
+    "total_quantity": 3
+  },
+  {
+    "id": 57,
+    "user_id": 57,
+    "total": 1269.91,
+    "discounted_total": 1158.21,
+    "total_products": 2,
+    "total_quantity": 9
+  },
+  {
+    "id": 58,
+    "user_id": 58,
+    "total": 1212.97,
+    "discounted_total": 1042.77,
+    "total_products": 2,
+    "total_quantity": 3
+  },
+  {
+    "id": 59,
+    "user_id": 59,
+    "total": 74029.97,
+    "discounted_total": 61859.29,
+    "total_products": 2,
+    "total_quantity": 3
+  },
+  {
+    "id": 60,
+    "user_id": 60,
+    "total": 7649.92,
+    "discounted_total": 6748.39,
+    "total_products": 2,
+    "total_quantity": 8
+  },
+  {
+    "id": 61,
+    "user_id": 61,
+    "total": 642.86,
+    "discounted_total": 571.58,
+    "total_products": 5,
+    "total_quantity": 14
+  },
+  {
+    "id": 62,
+    "user_id": 62,
+    "total": 2851.92,
+    "discounted_total": 2691.23,
+    "total_products": 2,
+    "total_quantity": 8
+  },
+  {
+    "id": 63,
+    "user_id": 63,
+    "total": 511.92,
+    "discounted_total": 460.04,
+    "total_products": 4,
+    "total_quantity": 8
+  },
+  {
+    "id": 64,
+    "user_id": 64,
+    "total": 6032.81,
+    "discounted_total": 5389.02,
+    "total_products": 5,
+    "total_quantity": 19
+  },
+  {
+    "id": 65,
+    "user_id": 65,
+    "total": 1717.89,
+    "discounted_total": 1517.78,
+    "total_products": 4,
+    "total_quantity": 11
+  },
+  {
+    "id": 66,
+    "user_id": 66,
+    "total": 2295.93,
+    "discounted_total": 1907.41,
+    "total_products": 4,
+    "total_quantity": 7
+  },
+  {
+    "id": 67,
+    "user_id": 67,
+    "total": 443.96,
+    "discounted_total": 389.6,
+    "total_products": 3,
+    "total_quantity": 4
+  },
+  {
+    "id": 68,
+    "user_id": 68,
+    "total": 252.89,
+    "discounted_total": 221.05,
+    "total_products": 3,
+    "total_quantity": 11
+  },
+  {
+    "id": 69,
+    "user_id": 69,
+    "total": 7185.87,
+    "discounted_total": 6560.55,
+    "total_products": 5,
+    "total_quantity": 13
+  },
+  {
+    "id": 70,
+    "user_id": 70,
+    "total": 3794.83,
+    "discounted_total": 3295.62,
+    "total_products": 5,
+    "total_quantity": 17
+  },
+  {
+    "id": 71,
+    "user_id": 71,
+    "total": 77905.87,
+    "discounted_total": 72541.01,
+    "total_products": 4,
+    "total_quantity": 13
+  },
+  {
+    "id": 72,
+    "user_id": 72,
+    "total": 322.86,
+    "discounted_total": 291.77,
+    "total_products": 4,
+    "total_quantity": 14
+  },
+  {
+    "id": 73,
+    "user_id": 73,
+    "total": 21807.84,
+    "discounted_total": 20510.13,
+    "total_products": 6,
+    "total_quantity": 16
+  },
+  {
+    "id": 74,
+    "user_id": 74,
+    "total": 1562.41,
+    "discounted_total": 1379.22,
+    "total_products": 4,
+    "total_quantity": 9
+  },
+  {
+    "id": 75,
+    "user_id": 75,
+    "total": 346.44,
+    "discounted_total": 286.02,
+    "total_products": 4,
+    "total_quantity": 6
+  },
+  {
+    "id": 76,
+    "user_id": 76,
+    "total": 37629.86,
+    "discounted_total": 36017.72,
+    "total_products": 5,
+    "total_quantity": 14
+  },
+  {
+    "id": 77,
+    "user_id": 77,
+    "total": 999.95,
+    "discounted_total": 880.59,
+    "total_products": 3,
+    "total_quantity": 5
+  },
+  {
+    "id": 78,
+    "user_id": 78,
+    "total": 128964.87,
+    "discounted_total": 109890.08,
+    "total_products": 4,
+    "total_quantity": 13
+  },
+  {
+    "id": 79,
+    "user_id": 79,
+    "total": 1575.87,
+    "discounted_total": 1336.5,
+    "total_products": 6,
+    "total_quantity": 13
+  },
+  {
+    "id": 80,
+    "user_id": 80,
+    "total": 1504.93,
+    "discounted_total": 1217.93,
+    "total_products": 2,
+    "total_quantity": 7
+  },
+  {
+    "id": 81,
+    "user_id": 81,
+    "total": 242.85,
+    "discounted_total": 217.41,
+    "total_products": 4,
+    "total_quantity": 15
+  },
+  {
+    "id": 82,
+    "user_id": 82,
+    "total": 1974.84,
+    "discounted_total": 1674.54,
+    "total_products": 5,
+    "total_quantity": 16
+  },
+  {
+    "id": 83,
+    "user_id": 83,
+    "total": 150061.36,
+    "discounted_total": 125679,
+    "total_products": 5,
+    "total_quantity": 14
+  },
+  {
+    "id": 84,
+    "user_id": 84,
+    "total": 569.92,
+    "discounted_total": 542.55,
+    "total_products": 3,
+    "total_quantity": 8
+  },
+  {
+    "id": 85,
+    "user_id": 85,
+    "total": 179.94,
+    "discounted_total": 163.88,
+    "total_products": 2,
+    "total_quantity": 6
+  },
+  {
+    "id": 86,
+    "user_id": 86,
+    "total": 45249.9,
+    "discounted_total": 40809.21,
+    "total_products": 2,
+    "total_quantity": 10
+  },
+  {
+    "id": 87,
+    "user_id": 87,
+    "total": 309.92,
+    "discounted_total": 278.38,
+    "total_products": 3,
+    "total_quantity": 8
+  },
+  {
+    "id": 88,
+    "user_id": 88,
+    "total": 149.94,
+    "discounted_total": 128.13,
+    "total_products": 2,
+    "total_quantity": 6
+  },
+  {
+    "id": 89,
+    "user_id": 89,
+    "total": 2458.83,
+    "discounted_total": 2111.01,
+    "total_products": 6,
+    "total_quantity": 17
+  },
+  {
+    "id": 90,
+    "user_id": 90,
+    "total": 6059.84,
+    "discounted_total": 5010.11,
+    "total_products": 5,
+    "total_quantity": 16
+  },
+  {
+    "id": 91,
+    "user_id": 91,
+    "total": 259.94,
+    "discounted_total": 228.17,
+    "total_products": 2,
+    "total_quantity": 6
+  },
+  {
+    "id": 92,
+    "user_id": 92,
+    "total": 809.92,
+    "discounted_total": 680.17,
+    "total_products": 3,
+    "total_quantity": 8
+  },
+  {
+    "id": 93,
+    "user_id": 93,
+    "total": 1809.86,
+    "discounted_total": 1468.77,
+    "total_products": 5,
+    "total_quantity": 14
+  },
+  {
+    "id": 94,
+    "user_id": 94,
+    "total": 345.81,
+    "discounted_total": 312.15,
+    "total_products": 5,
+    "total_quantity": 19
+  },
+  {
+    "id": 95,
+    "user_id": 95,
+    "total": 154490.76,
+    "discounted_total": 129783.31,
+    "total_products": 6,
+    "total_quantity": 24
+  },
+  {
+    "id": 96,
+    "user_id": 96,
+    "total": 104.93,
+    "discounted_total": 92.51,
+    "total_products": 2,
+    "total_quantity": 7
+  },
+  {
+    "id": 97,
+    "user_id": 97,
+    "total": 2013.93,
+    "discounted_total": 1623.42,
+    "total_products": 3,
+    "total_quantity": 7
+  },
+  {
+    "id": 98,
+    "user_id": 98,
+    "total": 1010.78,
+    "discounted_total": 896.98,
+    "total_products": 6,
+    "total_quantity": 22
+  },
+  {
+    "id": 99,
+    "user_id": 99,
+    "total": 124.4,
+    "discounted_total": 117.96,
+    "total_products": 4,
+    "total_quantity": 10
+  },
+  {
+    "id": 100,
+    "user_id": 100,
+    "total": 33003.13,
+    "discounted_total": 31771.92,
+    "total_products": 2,
+    "total_quantity": 7
+  },
+  {
+    "id": 101,
+    "user_id": 101,
+    "total": 1551.88,
+    "discounted_total": 1464.78,
+    "total_products": 5,
+    "total_quantity": 12
+  },
+  {
+    "id": 102,
+    "user_id": 102,
+    "total": 171.9,
+    "discounted_total": 155.13,
+    "total_products": 5,
+    "total_quantity": 10
+  },
+  {
+    "id": 103,
+    "user_id": 103,
+    "total": 35.89,
+    "discounted_total": 31.79,
+    "total_products": 3,
+    "total_quantity": 11
+  },
+  {
+    "id": 104,
+    "user_id": 104,
+    "total": 1120.23,
+    "discounted_total": 990.53,
+    "total_products": 6,
+    "total_quantity": 27
+  },
+  {
+    "id": 105,
+    "user_id": 105,
+    "total": 147.91,
+    "discounted_total": 134.21,
+    "total_products": 3,
+    "total_quantity": 9
+  },
+  {
+    "id": 106,
+    "user_id": 106,
+    "total": 104.97,
+    "discounted_total": 94.38,
+    "total_products": 2,
+    "total_quantity": 3
+  },
+  {
+    "id": 107,
+    "user_id": 107,
+    "total": 129.97,
+    "discounted_total": 120.92,
+    "total_products": 2,
+    "total_quantity": 3
+  },
+  {
+    "id": 108,
+    "user_id": 108,
+    "total": 1062.96,
+    "discounted_total": 935.63,
+    "total_products": 2,
+    "total_quantity": 4
+  },
+  {
+    "id": 109,
+    "user_id": 109,
+    "total": 10089.94,
+    "discounted_total": 9615.55,
+    "total_products": 2,
+    "total_quantity": 6
+  },
+  {
+    "id": 110,
+    "user_id": 110,
+    "total": 37703.85,
+    "discounted_total": 31595.18,
+    "total_products": 5,
+    "total_quantity": 15
+  },
+  {
+    "id": 111,
+    "user_id": 111,
+    "total": 13899.91,
+    "discounted_total": 11845.13,
+    "total_products": 2,
+    "total_quantity": 9
+  },
+  {
+    "id": 112,
+    "user_id": 112,
+    "total": 384.88,
+    "discounted_total": 343.42,
+    "total_products": 4,
+    "total_quantity": 12
+  },
+  {
+    "id": 113,
+    "user_id": 113,
+    "total": 1624.87,
+    "discounted_total": 1480.45,
+    "total_products": 3,
+    "total_quantity": 13
+  },
+  {
+    "id": 114,
+    "user_id": 114,
+    "total": 37699.93,
+    "discounted_total": 33323.1,
+    "total_products": 2,
+    "total_quantity": 7
+  },
+  {
+    "id": 115,
+    "user_id": 115,
+    "total": 4526.87,
+    "discounted_total": 4223.96,
+    "total_products": 5,
+    "total_quantity": 13
+  },
+  {
+    "id": 116,
+    "user_id": 116,
+    "total": 9141.33,
+    "discounted_total": 8558.54,
+    "total_products": 5,
+    "total_quantity": 17
+  },
+  {
+    "id": 117,
+    "user_id": 117,
+    "total": 10989.86,
+    "discounted_total": 9985.79,
+    "total_products": 5,
+    "total_quantity": 14
+  },
+  {
+    "id": 118,
+    "user_id": 118,
+    "total": 158.85,
+    "discounted_total": 141.14,
+    "total_products": 4,
+    "total_quantity": 15
+  },
+  {
+    "id": 119,
+    "user_id": 119,
+    "total": 299.96,
+    "discounted_total": 252.16,
+    "total_products": 2,
+    "total_quantity": 4
+  },
+  {
+    "id": 120,
+    "user_id": 120,
+    "total": 879.92,
+    "discounted_total": 814.89,
+    "total_products": 3,
+    "total_quantity": 8
+  },
+  {
+    "id": 121,
+    "user_id": 121,
+    "total": 83.9,
+    "discounted_total": 79.41,
+    "total_products": 3,
+    "total_quantity": 10
+  },
+  {
+    "id": 122,
+    "user_id": 122,
+    "total": 27089.94,
+    "discounted_total": 24688.5,
+    "total_products": 3,
+    "total_quantity": 6
+  },
+  {
+    "id": 123,
+    "user_id": 123,
+    "total": 84301.79,
+    "discounted_total": 78514.37,
+    "total_products": 6,
+    "total_quantity": 21
+  },
+  {
+    "id": 124,
+    "user_id": 124,
+    "total": 469.85,
+    "discounted_total": 433.96,
+    "total_products": 4,
+    "total_quantity": 15
+  },
+  {
+    "id": 125,
+    "user_id": 125,
+    "total": 3364.92,
+    "discounted_total": 3047.81,
+    "total_products": 2,
+    "total_quantity": 8
+  },
+  {
+    "id": 126,
+    "user_id": 126,
+    "total": 1105.34,
+    "discounted_total": 920.91,
+    "total_products": 5,
+    "total_quantity": 16
+  },
+  {
+    "id": 127,
+    "user_id": 127,
+    "total": 1023.86,
+    "discounted_total": 887.48,
+    "total_products": 5,
+    "total_quantity": 14
+  },
+  {
+    "id": 128,
+    "user_id": 128,
+    "total": 10236.85,
+    "discounted_total": 9755.4,
+    "total_products": 5,
+    "total_quantity": 15
+  },
+  {
+    "id": 129,
+    "user_id": 129,
+    "total": 2246.3,
+    "discounted_total": 1878.79,
+    "total_products": 6,
+    "total_quantity": 20
+  },
+  {
+    "id": 130,
+    "user_id": 130,
+    "total": 30625.95,
+    "discounted_total": 29328.26,
+    "total_products": 3,
+    "total_quantity": 5
+  },
+  {
+    "id": 131,
+    "user_id": 131,
+    "total": 3702.71,
+    "discounted_total": 3474.09,
+    "total_products": 6,
+    "total_quantity": 19
+  },
+  {
+    "id": 132,
+    "user_id": 132,
+    "total": 13411.81,
+    "discounted_total": 11523.23,
+    "total_products": 6,
+    "total_quantity": 19
+  },
+  {
+    "id": 133,
+    "user_id": 133,
+    "total": 9559.87,
+    "discounted_total": 8818.7,
+    "total_products": 5,
+    "total_quantity": 13
+  },
+  {
+    "id": 134,
+    "user_id": 134,
+    "total": 2056.81,
+    "discounted_total": 1740.76,
+    "total_products": 6,
+    "total_quantity": 19
+  },
+  {
+    "id": 135,
+    "user_id": 135,
+    "total": 889.87,
+    "discounted_total": 751.73,
+    "total_products": 4,
+    "total_quantity": 13
+  },
+  {
+    "id": 136,
+    "user_id": 136,
+    "total": 405.93,
+    "discounted_total": 360.45,
+    "total_products": 3,
+    "total_quantity": 7
+  },
+  {
+    "id": 137,
+    "user_id": 137,
+    "total": 12442.86,
+    "discounted_total": 10941.81,
+    "total_products": 5,
+    "total_quantity": 14
+  },
+  {
+    "id": 138,
+    "user_id": 138,
+    "total": 15029.93,
+    "discounted_total": 13292.05,
+    "total_products": 2,
+    "total_quantity": 7
+  },
+  {
+    "id": 139,
+    "user_id": 139,
+    "total": 36.97,
+    "discounted_total": 36.17,
+    "total_products": 2,
+    "total_quantity": 3
+  },
+  {
+    "id": 140,
+    "user_id": 140,
+    "total": 643.91,
+    "discounted_total": 614.71,
+    "total_products": 3,
+    "total_quantity": 9
+  },
+  {
+    "id": 141,
+    "user_id": 141,
+    "total": 2991.36,
+    "discounted_total": 2506.71,
+    "total_products": 4,
+    "total_quantity": 14
+  },
+  {
+    "id": 142,
+    "user_id": 142,
+    "total": 2675.8,
+    "discounted_total": 2499.07,
+    "total_products": 6,
+    "total_quantity": 20
+  },
+  {
+    "id": 143,
+    "user_id": 143,
+    "total": 17609.79,
+    "discounted_total": 15464.38,
+    "total_products": 6,
+    "total_quantity": 21
+  },
+  {
+    "id": 144,
+    "user_id": 144,
+    "total": 4269.05,
+    "discounted_total": 3608.57,
+    "total_products": 5,
+    "total_quantity": 15
+  },
+  {
+    "id": 145,
+    "user_id": 145,
+    "total": 1153.84,
+    "discounted_total": 1030.1,
+    "total_products": 6,
+    "total_quantity": 16
+  },
+  {
+    "id": 146,
+    "user_id": 146,
+    "total": 562.82,
+    "discounted_total": 506.06,
+    "total_products": 6,
+    "total_quantity": 18
+  },
+  {
+    "id": 147,
+    "user_id": 147,
+    "total": 2102.83,
+    "discounted_total": 1898.14,
+    "total_products": 5,
+    "total_quantity": 17
+  },
+  {
+    "id": 148,
+    "user_id": 148,
+    "total": 71.93,
+    "discounted_total": 58.55,
+    "total_products": 2,
+    "total_quantity": 7
+  },
+  {
+    "id": 149,
+    "user_id": 149,
+    "total": 39227.33,
+    "discounted_total": 34702.26,
+    "total_products": 4,
+    "total_quantity": 17
+  },
+  {
+    "id": 150,
+    "user_id": 150,
+    "total": 1029.42,
+    "discounted_total": 989.15,
+    "total_products": 3,
+    "total_quantity": 8
+  },
+  {
+    "id": 151,
+    "user_id": 151,
+    "total": 247.85,
+    "discounted_total": 222.39,
+    "total_products": 5,
+    "total_quantity": 15
+  },
+  {
+    "id": 152,
+    "user_id": 152,
+    "total": 4119.91,
+    "discounted_total": 3369.71,
+    "total_products": 2,
+    "total_quantity": 9
+  },
+  {
+    "id": 153,
+    "user_id": 153,
+    "total": 4309.85,
+    "discounted_total": 3678.46,
+    "total_products": 6,
+    "total_quantity": 15
+  },
+  {
+    "id": 154,
+    "user_id": 154,
+    "total": 573.92,
+    "discounted_total": 532.54,
+    "total_products": 3,
+    "total_quantity": 8
+  },
+  {
+    "id": 155,
+    "user_id": 155,
+    "total": 131224.81,
+    "discounted_total": 110543.89,
+    "total_products": 5,
+    "total_quantity": 19
+  },
+  {
+    "id": 156,
+    "user_id": 156,
+    "total": 2643.86,
+    "discounted_total": 2422.79,
+    "total_products": 3,
+    "total_quantity": 14
+  },
+  {
+    "id": 157,
+    "user_id": 157,
+    "total": 6.98,
+    "discounted_total": 6.65,
+    "total_products": 2,
+    "total_quantity": 2
+  },
+  {
+    "id": 158,
+    "user_id": 158,
+    "total": 1169.89,
+    "discounted_total": 1079.68,
+    "total_products": 5,
+    "total_quantity": 11
+  },
+  {
+    "id": 159,
+    "user_id": 159,
+    "total": 451.84,
+    "discounted_total": 396.92,
+    "total_products": 6,
+    "total_quantity": 16
+  },
+  {
+    "id": 160,
+    "user_id": 160,
+    "total": 164.96,
+    "discounted_total": 142.66,
+    "total_products": 2,
+    "total_quantity": 4
+  },
+  {
+    "id": 161,
+    "user_id": 161,
+    "total": 2339.82,
+    "discounted_total": 2168.95,
+    "total_products": 5,
+    "total_quantity": 18
+  },
+  {
+    "id": 162,
+    "user_id": 162,
+    "total": 3236.87,
+    "discounted_total": 2982.32,
+    "total_products": 4,
+    "total_quantity": 13
+  },
+  {
+    "id": 163,
+    "user_id": 163,
+    "total": 1494.86,
+    "discounted_total": 1248.15,
+    "total_products": 5,
+    "total_quantity": 14
+  },
+  {
+    "id": 164,
+    "user_id": 164,
+    "total": 227.88,
+    "discounted_total": 195.93,
+    "total_products": 3,
+    "total_quantity": 12
+  },
+  {
+    "id": 165,
+    "user_id": 165,
+    "total": 20196.86,
+    "discounted_total": 17751.61,
+    "total_products": 6,
+    "total_quantity": 14
+  },
+  {
+    "id": 166,
+    "user_id": 166,
+    "total": 129.97,
+    "discounted_total": 108.97,
+    "total_products": 2,
+    "total_quantity": 3
+  },
+  {
+    "id": 167,
+    "user_id": 167,
+    "total": 48201.41,
+    "discounted_total": 46202.72,
+    "total_products": 3,
+    "total_quantity": 9
+  },
+  {
+    "id": 168,
+    "user_id": 168,
+    "total": 99.94,
+    "discounted_total": 91.93,
+    "total_products": 2,
+    "total_quantity": 6
+  },
+  {
+    "id": 169,
+    "user_id": 169,
+    "total": 36799.95,
+    "discounted_total": 33456.43,
+    "total_products": 2,
+    "total_quantity": 5
+  },
+  {
+    "id": 170,
+    "user_id": 170,
+    "total": 1829.86,
+    "discounted_total": 1512.89,
+    "total_products": 5,
+    "total_quantity": 14
+  },
+  {
+    "id": 171,
+    "user_id": 171,
+    "total": 219.94,
+    "discounted_total": 191.81,
+    "total_products": 2,
+    "total_quantity": 6
+  },
+  {
+    "id": 172,
+    "user_id": 172,
+    "total": 574.89,
+    "discounted_total": 495.78,
+    "total_products": 4,
+    "total_quantity": 11
+  },
+  {
+    "id": 173,
+    "user_id": 173,
+    "total": 17785.88,
+    "discounted_total": 16911.51,
+    "total_products": 4,
+    "total_quantity": 12
+  },
+  {
+    "id": 174,
+    "user_id": 174,
+    "total": 752.77,
+    "discounted_total": 701.39,
+    "total_products": 6,
+    "total_quantity": 23
+  },
+  {
+    "id": 175,
+    "user_id": 175,
+    "total": 349.97,
+    "discounted_total": 302.88,
+    "total_products": 2,
+    "total_quantity": 3
+  },
+  {
+    "id": 176,
+    "user_id": 176,
+    "total": 269.93,
+    "discounted_total": 218.17,
+    "total_products": 2,
+    "total_quantity": 7
+  },
+  {
+    "id": 177,
+    "user_id": 177,
+    "total": 2399.91,
+    "discounted_total": 2299.48,
+    "total_products": 2,
+    "total_quantity": 9
+  },
+  {
+    "id": 178,
+    "user_id": 178,
+    "total": 6785.79,
+    "discounted_total": 5846.4,
+    "total_products": 6,
+    "total_quantity": 21
+  },
+  {
+    "id": 179,
+    "user_id": 179,
+    "total": 27567.34,
+    "discounted_total": 25098.32,
+    "total_products": 6,
+    "total_quantity": 16
+  },
+  {
+    "id": 180,
+    "user_id": 180,
+    "total": 6.97,
+    "discounted_total": 6.87,
+    "total_products": 2,
+    "total_quantity": 3
+  },
+  {
+    "id": 181,
+    "user_id": 181,
+    "total": 4707.94,
+    "discounted_total": 4138.32,
+    "total_products": 3,
+    "total_quantity": 6
+  },
+  {
+    "id": 182,
+    "user_id": 182,
+    "total": 3411.8,
+    "discounted_total": 3195.45,
+    "total_products": 6,
+    "total_quantity": 20
+  },
+  {
+    "id": 183,
+    "user_id": 183,
+    "total": 62954.84,
+    "discounted_total": 59760.67,
+    "total_products": 5,
+    "total_quantity": 16
+  },
+  {
+    "id": 184,
+    "user_id": 184,
+    "total": 14015.98,
+    "discounted_total": 13307.5,
+    "total_products": 2,
+    "total_quantity": 2
+  },
+  {
+    "id": 185,
+    "user_id": 185,
+    "total": 1404.95,
+    "discounted_total": 1243.17,
+    "total_products": 2,
+    "total_quantity": 5
+  },
+  {
+    "id": 186,
+    "user_id": 186,
+    "total": 364.92,
+    "discounted_total": 359.72,
+    "total_products": 2,
+    "total_quantity": 8
+  },
+  {
+    "id": 187,
+    "user_id": 187,
+    "total": 10844.88,
+    "discounted_total": 9255.33,
+    "total_products": 4,
+    "total_quantity": 12
+  },
+  {
+    "id": 188,
+    "user_id": 188,
+    "total": 184.92,
+    "discounted_total": 171.55,
+    "total_products": 4,
+    "total_quantity": 8
+  },
+  {
+    "id": 189,
+    "user_id": 189,
+    "total": 1289.92,
+    "discounted_total": 1172.57,
+    "total_products": 3,
+    "total_quantity": 8
+  },
+  {
+    "id": 190,
+    "user_id": 190,
+    "total": 56079.92,
+    "discounted_total": 53242.95,
+    "total_products": 2,
+    "total_quantity": 8
+  },
+  {
+    "id": 191,
+    "user_id": 191,
+    "total": 43489.89,
+    "discounted_total": 36399,
+    "total_products": 5,
+    "total_quantity": 11
+  },
+  {
+    "id": 192,
+    "user_id": 192,
+    "total": 70627.3,
+    "discounted_total": 67061.66,
+    "total_products": 5,
+    "total_quantity": 20
+  },
+  {
+    "id": 193,
+    "user_id": 193,
+    "total": 655.8,
+    "discounted_total": 565.46,
+    "total_products": 6,
+    "total_quantity": 20
+  },
+  {
+    "id": 194,
+    "user_id": 194,
+    "total": 87090.9,
+    "discounted_total": 83615.86,
+    "total_products": 3,
+    "total_quantity": 10
+  },
+  {
+    "id": 195,
+    "user_id": 195,
+    "total": 44661.82,
+    "discounted_total": 37543.81,
+    "total_products": 6,
+    "total_quantity": 18
+  },
+  {
+    "id": 196,
+    "user_id": 196,
+    "total": 75209.82,
+    "discounted_total": 70006.8,
+    "total_products": 5,
+    "total_quantity": 18
+  },
+  {
+    "id": 197,
+    "user_id": 197,
+    "total": 58063.93,
+    "discounted_total": 55748.9,
+    "total_products": 3,
+    "total_quantity": 7
+  },
+  {
+    "id": 198,
+    "user_id": 198,
+    "total": 100565.86,
+    "discounted_total": 92308.32,
+    "total_products": 4,
+    "total_quantity": 14
+  },
+  {
+    "id": 199,
+    "user_id": 199,
+    "total": 28239.94,
+    "discounted_total": 26800.96,
+    "total_products": 2,
+    "total_quantity": 6
+  },
+  {
+    "id": 200,
+    "user_id": 200,
+    "total": 22694.77,
+    "discounted_total": 21783.54,
+    "total_products": 6,
+    "total_quantity": 23
+  },
+  {
+    "id": 201,
+    "user_id": 201,
+    "total": 128096.37,
+    "discounted_total": 109195.89,
+    "total_products": 4,
+    "total_quantity": 13
+  },
+  {
+    "id": 202,
+    "user_id": 202,
+    "total": 23114.79,
+    "discounted_total": 20545.55,
+    "total_products": 6,
+    "total_quantity": 21
+  },
+  {
+    "id": 203,
+    "user_id": 203,
+    "total": 50.95,
+    "discounted_total": 46.54,
+    "total_products": 2,
+    "total_quantity": 5
+  },
+  {
+    "id": 204,
+    "user_id": 204,
+    "total": 25591.84,
+    "discounted_total": 23182.99,
+    "total_products": 6,
+    "total_quantity": 16
+  },
+  {
+    "id": 205,
+    "user_id": 205,
+    "total": 16011.94,
+    "discounted_total": 14075.86,
+    "total_products": 2,
+    "total_quantity": 6
+  },
+  {
+    "id": 206,
+    "user_id": 206,
+    "total": 229.92,
+    "discounted_total": 213.26,
+    "total_products": 3,
+    "total_quantity": 8
+  },
+  {
+    "id": 207,
+    "user_id": 207,
+    "total": 22719.79,
+    "discounted_total": 20090.11,
+    "total_products": 6,
+    "total_quantity": 21
+  },
+  {
+    "id": 208,
+    "user_id": 208,
+    "total": 304.95,
+    "discounted_total": 260.12,
+    "total_products": 2,
+    "total_quantity": 5
+  }
+]
